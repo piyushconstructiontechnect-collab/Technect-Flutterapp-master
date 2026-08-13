@@ -1,0 +1,120 @@
+import 'package:flutter/material.dart';
+
+class MyColors {
+  static Color custom(String c) {
+    final int color = int.parse('0xFF$c');
+    return Color(color);
+  }
+
+  // Basic colors
+  static Color trans = Colors.transparent;
+  static Color white = Colors.white;
+  static Color black = Colors.black;
+
+  // Primary colors
+  static const Color primary = Color(0xFF1B2F62);
+  static const Color lightWhite = Color(0xFFFFFAC8);
+  static const Color grey = Color(0xFF777777);
+  static const Color grey1 = Color(0xFFA2A2A2);
+  static const Color greySecond = Color(0xFF555555);
+  static const Color greyThird = Color(0xFF989898);
+  static const Color greyFour = Color(0xFFD4D4D4);
+  static const Color greyFive = Color(0xFFE6E6E6);
+  static const Color lightBlue = Color(0xFF013B61);
+  static const Color lightBlueSecond = Color(0xFF001F73);
+  static const Color fontBlack = Color(0xFF000000);
+  static const Color red = Color(0xFFD83F3F);
+  static const Color redgray = Color(0xFFB62A2A);
+  static const Color greyDetails = Color(0xFF7D7D7D);
+  static const Color warning = Color(0xFFEB842A);
+  static const Color menuTile = Color(0xFFF7FAFF);
+  static const Color profileFill = Color(0xFFFFB26E);
+  static const Color profileRemaining = Color(0xFF2F4479);
+  static const Color iconColor = Color(0xFF999999);
+  static const Color progressRemaining = Color(0xFFD9D9D9);
+  static const Color metricBackground = Color(0xFFEFEFEF);
+  static const Color textGrey = Color(0xFF505050);
+  static const Color oldLace = Color(0xFFFFF5E8);
+  static const Color graniteGray = Color(0xFF676767);
+  static const Color backgroundColor = Color(0xFFF7F7F7);
+  static const Color hexGray92 = Color(0xFFEBEBEB);
+  static const Color shadeOfGray = Color(0xFF7C7A7A);
+  static const Color americanSilver = Color(0xFFD0D0D0);
+  static const Color davysGrey = Color(0xFF5D5D5D);
+  static const Color green = Color(0xFF3DA741);
+  static const Color paleGreen = Color(0xFFDAFFDB);
+  static const Color platinumGray = Color(0xFF797979);
+  static const Color graniteg = Color(0xFF656565);
+  static const Color silver = Color(0xFF5C5C5C);
+  static const Color yellowundertones = Color(0xFFD4FFC6);
+  static const Color verypaleBlue = Color(0xFFCDDBFF);
+  static const Color paleRed = Color(0xFFFFC4C4);
+  static const Color warmOrange = Color(0xFFFBDFC7);
+  static const Color spanishGray = Color(0xFFB9B9B9);
+  static const Color veryPaleBlue = Color(0xFFE6EDFF);
+  static const Color darkCharcoal = Color(0xFF484848);
+  static const Color philippineGray = Color(0xFF918F8F);
+  static const Color veryPaleOrange = Color(0xFFFFEFE0);
+  static const Color gray32 = Color(0xFF525252);
+  static const Color whiteBlue = Color(0xFFE7EEFF);
+  static const Color mediumSeaGreen = Color(0xFF3DA741);
+  static const Color lightGray = Color(0xFF3E3E3E);
+  static const Color mutedGreen = Color(0xFF3DA741);
+  static const Color greenBtn = Color(0xFF069900);
+  static const Color darkSilver = Color(0xFF6D6D6D);
+  static const Color veryLightGrey = Color(0xFFCDCDCD);
+  static const Color paleMagentaGreen = Color(0xFFD1FFC8);
+  static const Color mistyRosecolor = Color(0xFFFFE8E8);
+  static const Color oldLacelight = Color(0xFFFFF5E4);
+  static const Color paleBluecolor = Color(0xFFDAE4FF);
+  static const Color oldSilver = Color(0xFF838383);
+  static const Color brightGray = Color(0xFFEEEEEE);
+  static const Color yellow = Color(0xFFFFED29);
+  static const Color yellowRemaining = Color(0x80FFED29);
+  static const Color ghostWhite = Color(0xFFF7FAFF);
+  static const Color brightGray1 = Color(0xFFE9E9E9);
+  static const Color charcoal = Color(0xFF494949);
+  static const Color mistyRose = Color(0xFFFFE5E2);
+  static const Color aquacolor = Color(0xFFFFEBEB);
+  static const Color faneuilBrick = Color(0xFFB77A73);
+  static const Color dopelyColors = Color(0xFF6C6C6C);
+  static const Color gray53 = Color(0xFF878787);
+  static const Color gray54 = Color(0xFF545454);
+  static const Color sonicSilver = Color(0xFF747474);
+  static const Color blanchedAlmond = Color(0xFFFFEDCF);
+  static const Color lavender = Color(0xFFE6E8FF);
+  static const Color paleBlue = Color(0xFFDEE8FF);
+  static const Color greyE5 = Color(0xFFE5E5E5);
+  static const Color grayD4 = Color(0xFFD4D4D4);
+  static const Color grayD6 = Color(0xFFD6D6D6);
+  static const Color grayDC = Color(0xFFDCDCDC);
+  static const Color grayF2 = Color(0xFFF2F2F2);
+  static const Color grayF7 = Color(0xFFF7F7F7);
+  static const Color gray5D = Color(0xFF5D5D5D);
+  static const Color chineseSilver = Color(0xFFC8C8C8);
+  static const Color veryDarkGray = Color(0xFF6F6F6F);
+  static const Color dustyGray = Color(0xFF979595);
+  static const Color gray2E = Color(0xFF2E2E2E);
+  static const Color gra54 = Color(0xFF545454);
+  static const Color red33 = Color(0xFFC33420);
+  static const Color gra54EA = Color(0xFFEAEAEA);
+  static const Color grayE6 = Color(0xFFE6EDFF);
+  static const Color grayC2 = Color(0xFFC2D3FF);
+  static const Color grayEA = Color(0xFFEAEAEA);
+  static const Color grayA5 = Color(0xFFA5A5A5);
+  static const Color pendingBtn = Color(0xFFFEF7E8);
+  static const Color rejectBtn = Color(0xFFFCECE9);
+  static const Color grayCD = Color(0xFFCDCDCD);
+  static const Color blueBorder = Color(0xFF0B1429);
+  static const Color tertiary = Color.fromARGB(255, 254, 249, 189);
+  static const Color golden = Color(0xFFE5B30F);
+  static const Color grey4 = Color(0xFFEBF0FF);
+
+  // Text field colors
+  static const Color textFieldBorder = Color(0xFFA0A0A0);
+  static const Color textFieldDivider = Color(0xFF9F9F9F);
+  static const Color textFieldBackground = Color(0xFF1B2F62);
+  static const Color darkGrayishRed = Color(0xFF9D9999);
+  static const Color darkGray = Color(0xFF5B5B5B);
+  static const Color dimGray = Color(0xFF696969);
+}

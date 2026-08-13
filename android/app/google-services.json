@@ -1,0 +1,66 @@
+{
+  "project_info": {
+    "project_number": "102792963565",
+    "project_id": "construction-technect-18f09",
+    "storage_bucket": "construction-technect-18f09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102792963565:android:0ebbe861adb0ebef60f3e4",
+        "android_client_info": {
+          "package_name": "com.constructiontechnet.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "102792963565-3ugsov23978rn4s16ugstv4favjdmacp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.constructiontechnet.app",
+            "certificate_hash": "1cd6a4e565fa6b0a74d859845e04f632497551b2"
+          }
+        },
+        {
+          "client_id": "102792963565-62tnjo7l019rovmhe22f9j98ohp0066g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.constructiontechnet.app",
+            "certificate_hash": "7918667813c05a50487b510b598725fa04534b93"
+          }
+        },
+        {
+          "client_id": "102792963565-hf4r91tvml46lhh1cg3a5fl1kb5tn0bo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.constructiontechnet.app",
+            "certificate_hash": "6aa4eb8833023b12c473d7bf0af686bef17894a7"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoyBiJCI-p04Ozy0h2R1Y6yODZL4jK0K4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "102792963565-6lt7t0nfjn2lkd1ocihbmk9hmaj3ph2n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "102792963565-gjk2vameb76lnfcq4ijibqn3nr7v5pm7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.constructiontechnet.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
